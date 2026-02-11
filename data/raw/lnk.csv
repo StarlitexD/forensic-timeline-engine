@@ -1,0 +1,3 @@
+timestamp,artifact_type,event_type,user,source,details
+2024-11-24 14:00:30,LNK,ShortcutAccess,jai,LNK,Shortcut to Downloads folder accessed
+2024-11-24 14:19:50,LNK,ShortcutAccess,admin,LNK,Shortcut to unknown.exe accessed

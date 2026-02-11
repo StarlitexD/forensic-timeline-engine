@@ -1,0 +1,17 @@
+Query: suspicious executable run from downloads
+
+Score: 0.586
+Timestamp: 2024-11-24 14:20:45
+Artifact: EVTX
+Details: unknown.exe executed from Downloads
+----------------------------------------
+Score: 0.315
+Timestamp: 2024-11-24 14:21:00
+Artifact: PREFETCH
+Details: unknown.exe first run detected
+----------------------------------------
+Score: 0.219
+Timestamp: 2024-11-24 14:00:30
+Artifact: LNK
+Details: Shortcut to Downloads folder accessed
+----------------------------------------

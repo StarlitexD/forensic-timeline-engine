@@ -1,0 +1,4 @@
+timestamp,artifact_type,event_type,user,source,details
+2024-11-24 14:01:05,EVTX,ProcessStart,jai,Security.evtx,cmd.exe started by user
+2024-11-24 14:05:12,EVTX,ProcessStart,jai,Security.evtx,powershell.exe executed
+2024-11-24 14:20:45,EVTX,ProcessStart,admin,Security.evtx,unknown.exe executed from Downloads

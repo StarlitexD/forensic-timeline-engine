@@ -1,0 +1,4 @@
+timestamp,artifact_type,event_type,user,source,details
+2024-11-24 14:02:10,PREFETCH,ProcessExecution,jai,PREFETCH,cmd.exe execution recorded
+2024-11-24 14:06:00,PREFETCH,ProcessExecution,jai,PREFETCH,powershell.exe execution recorded
+2024-11-24 14:21:00,PREFETCH,ProcessExecution,admin,PREFETCH,unknown.exe first run detected
